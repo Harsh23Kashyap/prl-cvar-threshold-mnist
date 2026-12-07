@@ -1,0 +1,30 @@
+{
+ "ran": true,
+ "exit_code": 0,
+ "failure_kept": false,
+ "outputs": [
+  "results/rerun/prl-released-s0.json",
+  "results/rerun/prl-quantile-s0.json",
+  "results/rerun/prl-released-s1.json",
+  "results/rerun/prl-quantile-s1.json",
+  "results/rerun/prl-released-s2.json",
+  "results/rerun/prl-quantile-s2.json",
+  "results/rerun/erm-s0.json"
+ ],
+ "seal_checked": true,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "erm_seeds": [
+  0
+ ],
+ "arms": [
+  "prl-released",
+  "prl-quantile",
+  "erm"
+ ],
+ "n_train": 4000,
+ "n_eval": 2000
+}

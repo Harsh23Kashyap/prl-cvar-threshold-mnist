@@ -1,0 +1,4 @@
+invoked 2026-12-02T02:04:08+0530
+command: cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/run_extension.py
+exit 0
+returned 2026-12-02T02:25:46+0530

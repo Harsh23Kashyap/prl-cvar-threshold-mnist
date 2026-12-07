@@ -1,0 +1,7 @@
+erm-s0 0 28.388 {"arm": "erm", "seed": 0, "train_seconds": 5.47, "eval_seconds": 20.55, "clean_acc": 0.783, "prob_acc": {"0.1": 0.731, "0.05": 0.718, "0.01": 0.701}, "pgd10_acc": 0.004}
+
+prl-released-s0 0 87.282 {"arm": "prl-released", "seed": 0, "train_seconds": 60.58, "eval_seconds": 24.2, "clean_acc": 0.845, "prob_acc": {"0.1": 0.792, "0.05": 0.784, "0.01": 0.754}, "pgd10_acc": 0.003}
+
+prl-released-s1 0 85.458 {"arm": "prl-released", "seed": 1, "train_seconds": 63.27, "eval_seconds": 19.6, "clean_acc": 0.843, "prob_acc": {"0.1": 0.794, "0.05": 0.781, "0.01": 0.753}, "pgd10_acc": 0.004}
+
+exit 0

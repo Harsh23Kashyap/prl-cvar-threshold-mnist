@@ -1,0 +1,39 @@
+{
+ "ran": true,
+ "exit_code": 0,
+ "failure_kept": false,
+ "outputs": [
+  "results/extension/prl-released-s0.json",
+  "results/extension/prl-quantile-s0.json",
+  "results/extension/prl-released-s1.json",
+  "results/extension/prl-quantile-s1.json",
+  "results/extension/prl-released-s2.json",
+  "results/extension/prl-quantile-s2.json",
+  "results/extension/erm-s0.json"
+ ],
+ "seal_checked": true,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "erm_seeds": [
+  0
+ ],
+ "arms": [
+  "prl-released",
+  "prl-quantile",
+  "erm"
+ ],
+ "n_train": 4000,
+ "n_eval": 2000,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/run_extension.py",
+ "started": "2026-12-02T02:04:08+0530",
+ "finished": "2026-12-02T02:25:46+0530",
+ "receipts": 7,
+ "progress": "results/extension/progress.jsonl",
+ "launch_log": "results/extension-launch.log",
+ "runner_record": "results/extension-run.runner.json",
+ "analysis": "results/extension-analysis.json",
+ "record_note": "command, started, finished, receipts, progress, launch_log, runner_record and analysis were added after the run; every other field is the runner's record, kept byte for byte in results/extension-run.runner.json. started and finished are from results/extension-launch.log; the heavy lock was granted at once (results/extension/ created 2026-12-02T02:04:09+0530)."
+}

@@ -1,0 +1,9 @@
+{
+ "slug": "study-115",
+ "institution": "University of Pennsylvania",
+ "area": "robust machine learning under random input perturbations",
+ "accent": "#6d5f87",
+ "type_pairing": "Avenir Next Condensed headings, labels and figures at weight 500 / Hoefler Text body with lining figures / Monaco image ids",
+ "archetype": "lot inspection split: question and the paper's Table 3 result beside one saved test image's tally strips, then a full-width inspection bench with a case list, strips for both threshold rules, a seed switch and export, then labelled disclosures",
+ "signature": "100-copy tally strips: each test image's 100 perturbed copies drawn as 100 cells filled to the number classified correctly, with the acceptance line at 90 of 100 that ProbAcc(0.1) counts"
+}

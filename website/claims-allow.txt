@@ -1,0 +1,10 @@
+# Structural numbers that may appear in page text without a claim. Per-image counts and MNIST test indices in the
+# inspection bench are data from results/extension/*.json, checked field by field by build/check_projection.py.
+# seed id
+2
+# axis tick on the ProbAcc chart
+70
+# citation year, arXiv id and license version
+2022
+2202.01136
+4.0

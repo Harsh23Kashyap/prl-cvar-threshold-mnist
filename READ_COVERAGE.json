@@ -1,0 +1,140 @@
+{
+  "paper": {
+    "title": "Probabilistically Robust Learning: Balancing Average- and Worst-case Performance",
+    "version": "arXiv 2202.01136v3",
+    "url": "https://arxiv.org/abs/2202.01136",
+    "pdf_sha256": "9e6a8888ffefcd1c24bcb76f81366f439cb4a0f567a67dae3dde410cd565d782"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Adversarially Robust Learning (2.1, 2.2, Remark 2.1)",
+    "3 Probabilistically robust learning (3.1, 3.2, Definition 3.1)",
+    "5 A tractable, risk-aware algorithm (5.1, 5.2, Proposition 5.1, Algorithm 1)",
+    "6 Experiments (baselines, evaluation metrics, Tables 1 to 3, Figure 3, ablation and Figure 4)",
+    "7 Conclusion (future work and stated limits)",
+    "Appendix C Hyperparameter selection and implementation details (C.1 to C.4)"
+  ],
+  "pages_total": 20,
+  "pages_read": 8,
+  "pages_skimmed": 12,
+  "pages_read_list": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    20
+  ],
+  "pages_skimmed_list": [
+    5,
+    6,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "skim_note": "Pages 5 and 6 (Section 4 theory): headings and the statements of Propositions 4.1 and 4.2 located only. Pages 10 to 12 (references) and 13 to 19 (Appendices A and B, proofs): headings only. Nothing is claimed from these pages.",
+  "figures_total": 5,
+  "figures_inspected": [
+    "Table 1 (page 8, rendered at 110 dpi)",
+    "Table 2 (page 8, rendered at 110 dpi)",
+    "Table 3 MNIST (page 8, rendered at 110 dpi; values checked against the text extraction)",
+    "Figure 3 CVaR0.95 by method and dataset (page 8, rendered image)",
+    "Figure 4 clean against PGD accuracy over rho on CIFAR-10 (page 9, rendered image)",
+    "Algorithm 1 (page 7, layout text extraction)"
+  ],
+  "figures_not_inspected": [
+    "Figure 1 (caption read only)",
+    "Figure 2 (caption read only)",
+    "Figure 5 (appendix, page 13, not opened)"
+  ],
+  "code": {
+    "repo": "https://github.com/arobey1/advbench",
+    "commit": "bd2071d3ddf36775100819a99137a042da9e7d8e",
+    "license": "MIT",
+    "files_read": [
+      {
+        "path": "LICENSE.md",
+        "lines": 20
+      },
+      {
+        "path": "README.md",
+        "lines": 68
+      },
+      {
+        "path": "requirements.txt",
+        "lines": 98
+      },
+      {
+        "path": "advbench/scripts/train.py",
+        "lines": 140
+      },
+      {
+        "path": "advbench/algorithms.py",
+        "lines": 95
+      },
+      {
+        "path": "advbench/datasets.py",
+        "lines": 47
+      },
+      {
+        "path": "advbench/hparams_registry.py",
+        "lines": 155
+      },
+      {
+        "path": "advbench/evalulation_methods.py",
+        "lines": 70
+      },
+      {
+        "path": "advbench/networks.py",
+        "lines": 28
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "path": "advbench/algorithms.py (all classes except Algorithm, ERM and CVaR_SGD)",
+      "reason": "baselines and variants not on the reproduced ERM against PRL comparison"
+    },
+    {
+      "path": "advbench/datasets.py CIFAR10, SVHN, MNISTTensor",
+      "reason": "only the MNIST class is on the reproduced path"
+    },
+    {
+      "path": "advbench/networks.py ResNet",
+      "reason": "CIFAR-10 and SVHN only"
+    },
+    {
+      "path": "advbench/attacks.py",
+      "reason": "PGD attack code not read in this stage; the adversarial accuracy column is secondary to ProbAcc"
+    },
+    {
+      "path": "advbench/plotting/, advbench/scripts/sweep.py, collect_results.py, collect_losses.py, check_progress.py, advbench/command_launchers.py, advbench/model_selection.py, advbench/lib/",
+      "reason": "plotting, sweeps and reporting, not the training or evaluation path"
+    },
+    {
+      "path": "advbench/scripts/train.py lines 141 to 230",
+      "reason": "checkpoint and output handling after the epoch loop"
+    }
+  ],
+  "open_questions": [
+    "advbench/datasets.py lines 141 to 145 set train, validation and test all to the concatenation of the MNIST train and test sets; the 54,000 and 6,000 split at line 136 is commented out. Which split produced Table 3?",
+    "Appendix C.1 trains MNIST with Adadelta, learning rate 1.0, 150 epochs, no decay. The code uses SGD with learning rate 0.01, momentum 0.9, weight decay 3.5e-3, 50 epochs, decay at epochs 25, 35 and 40.",
+    "Algorithm 1 line 6 updates the CVaR threshold with g = 1 - (1/(rho M)) sum of indicators. The code (algorithms.py line 428) divides this gradient by the batch size and resets the threshold to 1 at every batch (line 410). With batch 64, step size 1.0 and T = 5 the threshold can move at most 5/64 from 1.0 per batch. Does this change what PRL optimizes?",
+    "ProbAcc in equation (6.1) uses >= 1 - rho. The code (evalulation_methods.py line 186) uses a strict >, so with 100 samples at rho = 0.01 it needs 100 of 100 correct where the paper's definition accepts 99 of 100.",
+    "The rho used for Table 3 is not stated. Appendix C.4 says rho was cross-validated over {0.01, 0.05, 0.1, 0.5, 1.0, 2.0, 3.0, 4.0} and that M = 20 and step size 1.0 were used throughout; the code's training default is beta 0.5, M 20, T 5.",
+    "Section 6 says Aug. accuracy uses 100 samples per point; Appendix C.1 says ten. The code uses 100 for both Aug. and ProbAcc.",
+    "Tables 1 to 3 give single numbers. No seed count or interval is stated in the sections read.",
+    "Provenance and checksums of the MNIST copy in the shared cache are not yet verified."
+  ]
+}

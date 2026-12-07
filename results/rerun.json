@@ -1,0 +1,188 @@
+{
+ "label": "clean rerun",
+ "environment": "the locked package environment (environment/.venv from environment/uv.lock, not rebuilt), bytecode off (PYTHONDONTWRITEBYTECODE=1, python -B, PYTHONPYCACHEPREFIX at an empty unused path so no existing .pyc was read), XDG and torch caches pointed at an empty unused path, user site-packages off; same seeds and code as the sealed run",
+ "commands": [
+  "cd ../../toolkit && PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=<pkg>/results/rerun-unused-pycache XDG_CACHE_HOME=<pkg>/results/rerun-unused-cache PYTHONNOUSERSITE=1 python3 -m prt heavy -- <pkg>/environment/.venv/bin/python -B <pkg>/scripts/run_extension.py rerun",
+  "cd ../../toolkit && PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=<pkg>/results/rerun-unused-pycache XDG_CACHE_HOME=<pkg>/results/rerun-unused-cache PYTHONNOUSERSITE=1 python3 -m prt heavy -- <pkg>/environment/.venv/bin/python -B <pkg>/scripts/analyze_extension.py rerun rerun-analysis.json",
+  "cd ../../toolkit && python3 -m prt heavy -- <pkg>/environment/.venv/bin/python -B <pkg>/validate/validate_extension.py rerun rerun-analysis.json rerun-validation.json",
+  "cd ../../toolkit && python3 -m prt heavy -- <pkg>/environment/.venv/bin/python -B <pkg>/validate/compare_rerun.py"
+ ],
+ "package_path": "<pkg> is .",
+ "started": "2026-12-02T02:34:09+0530",
+ "finished": "2026-12-02T02:52:45+0530",
+ "sealed_run": "results/extension",
+ "rerun_dir": "results/rerun",
+ "compared": [
+  "prl-released-s0.clean_acc",
+  "prl-released-s0.prob_acc.0.1",
+  "prl-released-s0.prob_acc.0.05",
+  "prl-released-s0.prob_acc.0.01",
+  "prl-released-s0.prob_acc_strict.0.1",
+  "prl-released-s0.prob_acc_strict.0.05",
+  "prl-released-s0.prob_acc_strict.0.01",
+  "prl-quantile-s0.clean_acc",
+  "prl-quantile-s0.prob_acc.0.1",
+  "prl-quantile-s0.prob_acc.0.05",
+  "prl-quantile-s0.prob_acc.0.01",
+  "prl-quantile-s0.prob_acc_strict.0.1",
+  "prl-quantile-s0.prob_acc_strict.0.05",
+  "prl-quantile-s0.prob_acc_strict.0.01",
+  "prl-released-s1.clean_acc",
+  "prl-released-s1.prob_acc.0.1",
+  "prl-released-s1.prob_acc.0.05",
+  "prl-released-s1.prob_acc.0.01",
+  "prl-released-s1.prob_acc_strict.0.1",
+  "prl-released-s1.prob_acc_strict.0.05",
+  "prl-released-s1.prob_acc_strict.0.01",
+  "prl-quantile-s1.clean_acc",
+  "prl-quantile-s1.prob_acc.0.1",
+  "prl-quantile-s1.prob_acc.0.05",
+  "prl-quantile-s1.prob_acc.0.01",
+  "prl-quantile-s1.prob_acc_strict.0.1",
+  "prl-quantile-s1.prob_acc_strict.0.05",
+  "prl-quantile-s1.prob_acc_strict.0.01",
+  "prl-released-s2.clean_acc",
+  "prl-released-s2.prob_acc.0.1",
+  "prl-released-s2.prob_acc.0.05",
+  "prl-released-s2.prob_acc.0.01",
+  "prl-released-s2.prob_acc_strict.0.1",
+  "prl-released-s2.prob_acc_strict.0.05",
+  "prl-released-s2.prob_acc_strict.0.01",
+  "prl-quantile-s2.clean_acc",
+  "prl-quantile-s2.prob_acc.0.1",
+  "prl-quantile-s2.prob_acc.0.05",
+  "prl-quantile-s2.prob_acc.0.01",
+  "prl-quantile-s2.prob_acc_strict.0.1",
+  "prl-quantile-s2.prob_acc_strict.0.05",
+  "prl-quantile-s2.prob_acc_strict.0.01",
+  "erm-s0.clean_acc",
+  "erm-s0.prob_acc.0.1",
+  "erm-s0.prob_acc.0.05",
+  "erm-s0.prob_acc.0.01",
+  "erm-s0.prob_acc_strict.0.1",
+  "erm-s0.prob_acc_strict.0.05",
+  "erm-s0.prob_acc_strict.0.01",
+  "primary.estimate",
+  "primary.decision",
+  "producer analysis: primary, paper ordering, secondary and mechanism blocks"
+ ],
+ "excluded_fields": [
+  "train_seconds",
+  "eval_seconds",
+  "receipt and progress seconds"
+ ],
+ "tolerances": {
+  "clean_acc and every ProbAcc value per arm and seed": "0.5 points (10 of 2,000 images)",
+  "primary.estimate": "0.5 points",
+  "primary.decision": "exact"
+ },
+ "matched": true,
+ "differences": [],
+ "largest_value_difference_points": 0.0,
+ "primary": {
+  "sealed": {
+   "estimate": -0.18016666666666667,
+   "ci95": [
+    -0.19549999999999998,
+    -0.16466666666666668
+   ],
+   "ci90": [
+    -0.1928333333333333,
+    -0.1673333333333333
+   ],
+   "per_seed": [
+    -0.227,
+    -0.082,
+    -0.2315
+   ],
+   "discordant_per_seed": [
+    578,
+    360,
+    583
+   ],
+   "n_images": 2000,
+   "decision": "released higher"
+  },
+  "rerun": {
+   "estimate": -0.18016666666666667,
+   "ci95": [
+    -0.19549999999999998,
+    -0.16466666666666668
+   ],
+   "ci90": [
+    -0.1928333333333333,
+    -0.1673333333333333
+   ],
+   "per_seed": [
+    -0.227,
+    -0.082,
+    -0.2315
+   ],
+   "discordant_per_seed": [
+    578,
+    360,
+    583
+   ],
+   "n_images": 2000,
+   "decision": "released higher"
+  }
+ },
+ "producer_analysis_blocks_equal": {
+  "primary": true,
+  "paper_ordering_released_minus_erm": true,
+  "secondary": true,
+  "mechanism_check": true
+ },
+ "identical_beyond_tolerance": {
+  "prl-released-s0": {
+   "images_with_different_correct_counts": 0,
+   "images_with_different_clean_correct": 0,
+   "eval_indices_equal": true,
+   "step_stats_equal": true,
+   "pgd10_acc_equal": true
+  },
+  "prl-quantile-s0": {
+   "images_with_different_correct_counts": 0,
+   "images_with_different_clean_correct": 0,
+   "eval_indices_equal": true,
+   "step_stats_equal": true,
+   "pgd10_acc_equal": true
+  },
+  "prl-released-s1": {
+   "images_with_different_correct_counts": 0,
+   "images_with_different_clean_correct": 0,
+   "eval_indices_equal": true,
+   "step_stats_equal": true,
+   "pgd10_acc_equal": true
+  },
+  "prl-quantile-s1": {
+   "images_with_different_correct_counts": 0,
+   "images_with_different_clean_correct": 0,
+   "eval_indices_equal": true,
+   "step_stats_equal": true,
+   "pgd10_acc_equal": true
+  },
+  "prl-released-s2": {
+   "images_with_different_correct_counts": 0,
+   "images_with_different_clean_correct": 0,
+   "eval_indices_equal": true,
+   "step_stats_equal": true,
+   "pgd10_acc_equal": true
+  },
+  "prl-quantile-s2": {
+   "images_with_different_correct_counts": 0,
+   "images_with_different_clean_correct": 0,
+   "eval_indices_equal": true,
+   "step_stats_equal": true,
+   "pgd10_acc_equal": true
+  },
+  "erm-s0": {
+   "images_with_different_correct_counts": 0,
+   "images_with_different_clean_correct": 0,
+   "eval_indices_equal": true,
+   "step_stats_equal": true,
+   "pgd10_acc_equal": true
+  }
+ },
+ "rerun_validation": "results/rerun-validation.json"
+}

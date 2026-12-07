@@ -1,0 +1,1 @@
+{"threads": 10, "erm_s_per_batch64": 0.0798, "prl_released_M10_T2_s_per_batch64": 0.9395, "prl_quantile_M10_s_per_batch64": 0.857, "eval_s_per_image_forward": 0.00025780642032623293, "pgd10_s_per_image": 0.0045024919509887695}

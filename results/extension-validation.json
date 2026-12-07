@@ -1,0 +1,523 @@
+{
+ "validator": "validate/validate_extension.py",
+ "run": "extension",
+ "inputs": {
+  "results/extension/prl-released-s0.json": "501c7e67ca22b4170874932cca0b1bcdee69c28530e8982a95e5c70bdd396ae6",
+  "results/extension/prl-released-s0.receipt.json.gz": "41022971475d9e0ea77fda84d25fbfef67bff15a4323cbf23a5b409603544487",
+  "results/extension/prl-quantile-s0.json": "e69bc12b69b01ed0de5a302babce0e5e164a6f43dc5a2a9338191d95e3c95241",
+  "results/extension/prl-quantile-s0.receipt.json.gz": "527845cc912193e14cd44f70c60556c0969d9d4df70885edb62f2f57f80cd959",
+  "results/extension/prl-released-s1.json": "558221595f24ce20dcaea9d745269bf177ce73ea8e49fba944bd9c74ce4e7270",
+  "results/extension/prl-released-s1.receipt.json.gz": "59bf66fe9a53972a1f307a044c3609dea22e42b3a212f37fef8a2bbc1c5650cb",
+  "results/extension/prl-quantile-s1.json": "23d4fe789bd8edcffb1cfaac08042b87ddfb848616df749a499590b7dba1c3ba",
+  "results/extension/prl-quantile-s1.receipt.json.gz": "b940b958a192cc6f484bdecf3d6b76ed77ab9bd3e751eb6c3b091cb3122a8927",
+  "results/extension/prl-released-s2.json": "f0aa800da7b2efe6bf9b00367c92e63df02a8ba5a1e8dbd84b21343d9cd3060e",
+  "results/extension/prl-released-s2.receipt.json.gz": "242ecd13a4d9f967011ef5c1f61d9a9ed11778246e29276876dd92ca77a09457",
+  "results/extension/prl-quantile-s2.json": "cde601331068ae47a47db8b3db1b7ac73cbed83b5b8a9e39416e01d7725f2fb4",
+  "results/extension/prl-quantile-s2.receipt.json.gz": "6a3bf423664e7875d428a02656113ebe927f2c5250852c6c5bf5838ae1bf5724",
+  "results/extension/erm-s0.json": "1becbf73040a5d80d52769547ce1a23a602e934db8c6748a013fd23daa0f55e4",
+  "results/extension/erm-s0.receipt.json.gz": "96d514f86022f3af83710ff5eafd600946d9b334cea38513c636e101ae4ae3e5",
+  "results/extension-run.json": "d726d3e6459a266b196dac0576a97d1d48cdfc631ab1e71fabd9ecbfb70d2708",
+  "results/extension-analysis.json": "ca294d81d4fd3835343fa4128a6728165a097c1d7bb68ad3376ddde1dcd75c7f",
+  "results/extension/progress.jsonl": "8151220ee7c2bf405f56434638c916967f0941a40619ea66feaedff0ed096078"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "plan complete: 3 seeds of both PRL arms and ERM seed 0",
+   "ok": true,
+   "detail": "7 of 7 planned runs present; missing files: none"
+  },
+  {
+   "name": "runner record matches the plan",
+   "ok": true,
+   "detail": "outputs 7 of 7 in plan order; exit_code 0"
+  },
+  {
+   "name": "identity prl-released-s0",
+   "ok": true,
+   "detail": "arm, seed, settings, 63 steps and 2000 per-image records as in PROTOCOL.md"
+  },
+  {
+   "name": "metrics recomputed prl-released-s0",
+   "ok": true,
+   "detail": "ProbAcc(0.1) 0.8290 recomputed vs 0.8290 reported; clean 0.8710 vs 0.8710; all 8 values equal; pgd10_acc has no per-image record, only checked as a count of 7 of 2000"
+  },
+  {
+   "name": "receipt prl-released-s0",
+   "ok": true,
+   "detail": "returncode 0; command flags match; stdout summary matches the output file"
+  },
+  {
+   "name": "identity prl-quantile-s0",
+   "ok": true,
+   "detail": "arm, seed, settings, 63 steps and 2000 per-image records as in PROTOCOL.md"
+  },
+  {
+   "name": "metrics recomputed prl-quantile-s0",
+   "ok": true,
+   "detail": "ProbAcc(0.1) 0.6020 recomputed vs 0.6020 reported; clean 0.6345 vs 0.6345; all 8 values equal; pgd10_acc has no per-image record, only checked as a count of 93 of 2000"
+  },
+  {
+   "name": "receipt prl-quantile-s0",
+   "ok": true,
+   "detail": "returncode 0; command flags match; stdout summary matches the output file"
+  },
+  {
+   "name": "identity prl-released-s1",
+   "ok": true,
+   "detail": "arm, seed, settings, 63 steps and 2000 per-image records as in PROTOCOL.md"
+  },
+  {
+   "name": "metrics recomputed prl-released-s1",
+   "ok": true,
+   "detail": "ProbAcc(0.1) 0.8265 recomputed vs 0.8265 reported; clean 0.8655 vs 0.8655; all 8 values equal; pgd10_acc has no per-image record, only checked as a count of 6 of 2000"
+  },
+  {
+   "name": "receipt prl-released-s1",
+   "ok": true,
+   "detail": "returncode 0; command flags match; stdout summary matches the output file"
+  },
+  {
+   "name": "identity prl-quantile-s1",
+   "ok": true,
+   "detail": "arm, seed, settings, 63 steps and 2000 per-image records as in PROTOCOL.md"
+  },
+  {
+   "name": "metrics recomputed prl-quantile-s1",
+   "ok": true,
+   "detail": "ProbAcc(0.1) 0.7445 recomputed vs 0.7445 reported; clean 0.7815 vs 0.7815; all 8 values equal; pgd10_acc has no per-image record, only checked as a count of 37 of 2000"
+  },
+  {
+   "name": "receipt prl-quantile-s1",
+   "ok": true,
+   "detail": "returncode 0; command flags match; stdout summary matches the output file"
+  },
+  {
+   "name": "identity prl-released-s2",
+   "ok": true,
+   "detail": "arm, seed, settings, 63 steps and 2000 per-image records as in PROTOCOL.md"
+  },
+  {
+   "name": "metrics recomputed prl-released-s2",
+   "ok": true,
+   "detail": "ProbAcc(0.1) 0.7945 recomputed vs 0.7945 reported; clean 0.8385 vs 0.8385; all 8 values equal; pgd10_acc has no per-image record, only checked as a count of 16 of 2000"
+  },
+  {
+   "name": "receipt prl-released-s2",
+   "ok": true,
+   "detail": "returncode 0; command flags match; stdout summary matches the output file"
+  },
+  {
+   "name": "identity prl-quantile-s2",
+   "ok": true,
+   "detail": "arm, seed, settings, 63 steps and 2000 per-image records as in PROTOCOL.md"
+  },
+  {
+   "name": "metrics recomputed prl-quantile-s2",
+   "ok": true,
+   "detail": "ProbAcc(0.1) 0.5630 recomputed vs 0.5630 reported; clean 0.6030 vs 0.6030; all 8 values equal; pgd10_acc has no per-image record, only checked as a count of 154 of 2000"
+  },
+  {
+   "name": "receipt prl-quantile-s2",
+   "ok": true,
+   "detail": "returncode 0; command flags match; stdout summary matches the output file"
+  },
+  {
+   "name": "identity erm-s0",
+   "ok": true,
+   "detail": "arm, seed, settings, 63 steps and 2000 per-image records as in PROTOCOL.md"
+  },
+  {
+   "name": "metrics recomputed erm-s0",
+   "ok": true,
+   "detail": "ProbAcc(0.1) 0.7740 recomputed vs 0.7740 reported; clean 0.8110 vs 0.8110; all 8 values equal; pgd10_acc has no per-image record, only checked as a count of 0 of 2000"
+  },
+  {
+   "name": "receipt erm-s0",
+   "ok": true,
+   "detail": "returncode 0; command flags match; stdout summary matches the output file"
+  },
+  {
+   "name": "cohort indices equal the seed-115 rule in every run",
+   "ok": true,
+   "detail": "all 7 runs carry the 2000 test-set indices of the seed-115 rule, unique, in 0..9999"
+  },
+  {
+   "name": "progress log",
+   "ok": true,
+   "detail": "7 lines for 7 planned calls, return codes and seconds as in the receipts"
+  },
+  {
+   "name": "analysis secondary table",
+   "ok": true,
+   "detail": "7 of 7 secondary rows equal the recomputed values"
+  },
+  {
+   "name": "primary per-seed differences and discordant counts",
+   "ok": true,
+   "detail": "per seed [-22.7, -8.2, -23.15] points; discordant [578, 360, 583] recomputed vs [578, 360, 583] reported"
+  },
+  {
+   "name": "primary estimate",
+   "ok": true,
+   "detail": "-18.0167 points recomputed vs -18.0167 reported"
+  },
+  {
+   "name": "primary intervals within the Monte Carlo tolerance",
+   "ok": true,
+   "detail": "95% [-19.55, -16.47] vs [-19.55, -16.47]; 90% [-19.28, -16.73] vs [-19.28, -16.73] points; tolerance 0.15 points"
+  },
+  {
+   "name": "decision",
+   "ok": true,
+   "detail": "'released higher' recomputed vs 'released higher' reported"
+  },
+  {
+   "name": "paper ordering, released minus ERM",
+   "ok": true,
+   "detail": "4.27 points, 95% [2.68, 5.9], shown True recomputed vs 4.27, [2.68, 5.88], True reported"
+  },
+  {
+   "name": "mechanism numbers from step_stats",
+   "ok": true,
+   "detail": "mean, full-batch maximum and last-epoch active fraction for 6 PRL runs"
+  },
+  {
+   "name": "mechanism condition",
+   "ok": true,
+   "detail": "released full-batch maxima [0.015625, 0.015625, 0.015625] against 1/64; quantile means [1.21, 1.043, 1.247] against 0.1"
+  },
+  {
+   "name": "analysis constants",
+   "ok": true,
+   "detail": "seeds [0, 1, 2], MDE 0.025, margin 0.02"
+  },
+  {
+   "name": "cohort rule reading",
+   "ok": true,
+   "detail": "a fresh torch.Generator seeded 115 and torch.manual_seed(115) give the same permutation"
+  },
+  {
+   "name": "sealed files unchanged",
+   "ok": true,
+   "detail": "8 of 8 sealed files match results/freeze.json"
+  },
+  {
+   "name": "MNIST files match FEASIBILITY.md",
+   "ok": true,
+   "detail": "4 of 4 sha256 values match"
+  },
+  {
+   "name": "train and test separation",
+   "ok": true,
+   "detail": "cohort indices address the t10k test file; training reads the train file only (PROTOCOL.md, Data). The outputs record no training indices, so the seed-0 training pool rule is not recomputed here."
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: prl-quantile seed 0 per-image counts shuffled",
+   "rejected": true,
+   "failed_checks": [
+    "primary per-seed differences and discordant counts",
+    "primary intervals within the Monte Carlo tolerance"
+   ],
+   "discordant_per_seed": [
+    864,
+    360,
+    583
+   ],
+   "discordance_changed": true
+  },
+  {
+   "name": "reorder: prl-released seed 1 cohort order reversed with its records",
+   "rejected": true,
+   "failed_checks": [
+    "cohort indices equal the seed-115 rule in every run",
+    "primary per-seed differences and discordant counts",
+    "paper ordering, released minus ERM"
+   ]
+  },
+  {
+   "name": "score change: one prl-released seed 2 image set from at least 99 to 0 of 100 correct",
+   "rejected": true,
+   "failed_checks": [
+    "metrics recomputed prl-released-s2",
+    "analysis secondary table",
+    "primary per-seed differences and discordant counts",
+    "primary estimate",
+    "paper ordering, released minus ERM"
+   ]
+  },
+  {
+   "name": "score change: reported ProbAcc(0.1) of prl-quantile seed 1 raised by one image",
+   "rejected": true,
+   "failed_checks": [
+    "metrics recomputed prl-quantile-s1",
+    "receipt prl-quantile-s1"
+   ]
+  },
+  {
+   "name": "score change: analysis primary estimate moved by 1 point",
+   "rejected": true,
+   "failed_checks": [
+    "primary estimate"
+   ]
+  },
+  {
+   "name": "membership change: one ERM cohort index replaced by a test image outside the cohort",
+   "rejected": true,
+   "failed_checks": [
+    "cohort indices equal the seed-115 rule in every run"
+   ]
+  },
+  {
+   "name": "membership change: prl-quantile seed 2 dropped",
+   "rejected": true,
+   "failed_checks": [
+    "plan complete: 3 seeds of both PRL arms and ERM seed 0"
+   ]
+  },
+  {
+   "name": "membership change: last cohort image dropped from prl-released seed 0",
+   "rejected": true,
+   "failed_checks": [
+    "identity prl-released-s0",
+    "metrics recomputed prl-released-s0",
+    "cohort indices equal the seed-115 rule in every run",
+    "analysis secondary table",
+    "paired and mechanism recomputation"
+   ]
+  },
+  {
+   "name": "label flip: prl-released and prl-quantile labels swapped in every seed",
+   "rejected": true,
+   "failed_checks": [
+    "receipt prl-released-s0",
+    "receipt prl-quantile-s0",
+    "receipt prl-released-s1",
+    "receipt prl-quantile-s1",
+    "receipt prl-released-s2",
+    "receipt prl-quantile-s2",
+    "progress log",
+    "analysis secondary table",
+    "primary per-seed differences and discordant counts",
+    "primary estimate",
+    "primary intervals within the Monte Carlo tolerance",
+    "decision",
+    "paper ordering, released minus ERM",
+    "mechanism numbers from step_stats",
+    "mechanism condition"
+   ],
+   "recomputed_primary": 0.18016666666666667,
+   "sign_flipped": true
+  },
+  {
+   "name": "label flip: one clean_correct indicator flipped in prl-quantile seed 2",
+   "rejected": true,
+   "failed_checks": [
+    "metrics recomputed prl-quantile-s2",
+    "analysis secondary table"
+   ]
+  }
+ ],
+ "recomputed": {
+  "runs": {
+   "prl-released-s0": {
+    "clean_acc": 0.871,
+    "aug_acc": 0.864975,
+    "prob_acc": {
+     "0.1": 0.829,
+     "0.05": 0.82,
+     "0.01": 0.7975
+    },
+    "prob_acc_strict": {
+     "0.1": 0.8265,
+     "0.05": 0.817,
+     "0.01": 0.784
+    },
+    "pgd10_acc_reported": 0.0035
+   },
+   "prl-quantile-s0": {
+    "clean_acc": 0.6345,
+    "aug_acc": 0.626235,
+    "prob_acc": {
+     "0.1": 0.602,
+     "0.05": 0.5945,
+     "0.01": 0.58
+    },
+    "prob_acc_strict": {
+     "0.1": 0.601,
+     "0.05": 0.593,
+     "0.01": 0.571
+    },
+    "pgd10_acc_reported": 0.0465
+   },
+   "prl-released-s1": {
+    "clean_acc": 0.8655,
+    "aug_acc": 0.86286,
+    "prob_acc": {
+     "0.1": 0.8265,
+     "0.05": 0.8115,
+     "0.01": 0.792
+    },
+    "prob_acc_strict": {
+     "0.1": 0.825,
+     "0.05": 0.808,
+     "0.01": 0.7765
+    },
+    "pgd10_acc_reported": 0.003
+   },
+   "prl-quantile-s1": {
+    "clean_acc": 0.7815,
+    "aug_acc": 0.784835,
+    "prob_acc": {
+     "0.1": 0.7445,
+     "0.05": 0.7315,
+     "0.01": 0.714
+    },
+    "prob_acc_strict": {
+     "0.1": 0.7425,
+     "0.05": 0.7295,
+     "0.01": 0.699
+    },
+    "pgd10_acc_reported": 0.0185
+   },
+   "prl-released-s2": {
+    "clean_acc": 0.8385,
+    "aug_acc": 0.834975,
+    "prob_acc": {
+     "0.1": 0.7945,
+     "0.05": 0.788,
+     "0.01": 0.7685
+    },
+    "prob_acc_strict": {
+     "0.1": 0.7935,
+     "0.05": 0.7835,
+     "0.01": 0.756
+    },
+    "pgd10_acc_reported": 0.008
+   },
+   "prl-quantile-s2": {
+    "clean_acc": 0.603,
+    "aug_acc": 0.58849,
+    "prob_acc": {
+     "0.1": 0.563,
+     "0.05": 0.5515,
+     "0.01": 0.5405
+    },
+    "prob_acc_strict": {
+     "0.1": 0.561,
+     "0.05": 0.5505,
+     "0.01": 0.5335
+    },
+    "pgd10_acc_reported": 0.077
+   },
+   "erm-s0": {
+    "clean_acc": 0.811,
+    "aug_acc": 0.80992,
+    "prob_acc": {
+     "0.1": 0.774,
+     "0.05": 0.759,
+     "0.01": 0.741
+    },
+    "prob_acc_strict": {
+     "0.1": 0.772,
+     "0.05": 0.7535,
+     "0.01": 0.728
+    },
+    "pgd10_acc_reported": 0.0
+   }
+  },
+  "primary_endpoint": -0.18016666666666667,
+  "primary": {
+   "estimate": -0.18016666666666667,
+   "ci95": [
+    -0.19549999999999998,
+    -0.16466666666666668
+   ],
+   "ci90": [
+    -0.1928333333333333,
+    -0.1673333333333333
+   ],
+   "per_seed": [
+    -0.227,
+    -0.082,
+    -0.2315
+   ],
+   "discordant_per_seed": [
+    578,
+    360,
+    583
+   ],
+   "n_images": 2000,
+   "decision": "released higher"
+  },
+  "paper_ordering_released_minus_erm": {
+   "estimate": 0.04266666666666667,
+   "ci95": [
+    0.02683333333333333,
+    0.05900416666666661
+   ],
+   "ci90": [
+    0.02916666666666667,
+    0.056333333333333326
+   ],
+   "per_seed": [
+    0.055,
+    0.0525,
+    0.0205
+   ],
+   "discordant_per_seed": [
+    234,
+    401,
+    463
+   ],
+   "n_images": 2000,
+   "paper_ordering_shown": true
+  },
+  "mechanism_check": {
+   "prl-released": {
+    "0": {
+     "alpha_abs_dev_from_1_mean": 0.01307353624216621,
+     "alpha_abs_dev_from_1_max_full_batches": 0.015625,
+     "active_fraction_last_epoch": 0.6524305570693243
+    },
+    "1": {
+     "alpha_abs_dev_from_1_mean": 0.012712363035432876,
+     "alpha_abs_dev_from_1_max_full_batches": 0.015625,
+     "active_fraction_last_epoch": 0.6036210329759688
+    },
+    "2": {
+     "alpha_abs_dev_from_1_mean": 0.013409132551815774,
+     "alpha_abs_dev_from_1_max_full_batches": 0.015625,
+     "active_fraction_last_epoch": 0.6726934519552049
+    }
+   },
+   "prl-quantile": {
+    "0": {
+     "alpha_abs_dev_from_1_mean": 1.2098875026854257,
+     "alpha_abs_dev_from_1_max_full_batches": 1.3143243789672852,
+     "active_fraction_last_epoch": 0.5
+    },
+    "1": {
+     "alpha_abs_dev_from_1_mean": 1.0426889355220492,
+     "alpha_abs_dev_from_1_max_full_batches": 1.320420503616333,
+     "active_fraction_last_epoch": 0.5
+    },
+    "2": {
+     "alpha_abs_dev_from_1_mean": 1.247147066252572,
+     "alpha_abs_dev_from_1_max_full_batches": 1.3052862882614136,
+     "active_fraction_last_epoch": 0.5
+    }
+   }
+  },
+  "mechanism_passed": true
+ },
+ "units": "proportions of the 2,000 cohort images; differences are prl-quantile minus prl-released",
+ "definitions": {
+  "paper_prob_acc": "count of 100 correct perturbed copies >= (1 - rho) * 100",
+  "code_prob_acc_strict": "count > (1 - rho) * 100",
+  "bootstrap": "10000 resamples of images with numpy default_rng(115), percentile intervals, images shared across seeds",
+  "interval_tolerance": 0.0015
+ }
+}

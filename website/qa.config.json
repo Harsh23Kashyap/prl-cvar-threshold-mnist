@@ -1,0 +1,17 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": ["study-115-bench"],
+ "steps": [
+  {"name": "choose a test image", "actions": [{"click": "#case-5449"}], "expect": [{"text": ["#result", "Test image 5449"]}]},
+  {"name": "compare with the exact quantile", "actions": [{"select": ["#compare", "quantile"]}], "expect": [{"text": ["#result", "exact 0.5 quantile threshold, seed 0"]}]},
+  {"name": "switch to seed 2", "actions": [{"click": "#seed-2"}], "expect": [{"text": ["#result", "seed 2"]}, {"count": ["#evidence tbody tr", 7]}]},
+  {"name": "open methods and limits", "actions": [{"click": ".disclosures details:first-of-type summary"}], "expect": [{"visible": ".disclosures details:first-of-type .claim"}]}
+ ],
+ "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+ "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+ "colorSchemes": ["dark"],
+ "minTabStops": 8
+}
