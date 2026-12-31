@@ -74,7 +74,7 @@ function render(data: Data): void {
   <header class="first" aria-labelledby="title">
     <div class="lead">
       <p class="kicker">An independent study of Robey, Chamon, Pappas and Hassani, ICML 2022</p>
-      <h1 id="title">Proba\u00ADbilis\u00ADtically robust learning, checked on ${num("C1", "2,000")} MNIST test images</h1>
+      <h1 id="title">Which robustness threshold worked better on MNIST?</h1>
       <p class="question">The paper trains a classifier to be right on most random perturbations of an input instead of on the single worst one. Does its ordering, PRL above ordinary training (ERM), still hold at small scale on a CPU, trained with the threshold rule from the released code?</p>
       <dl class="pair-list facts">
         <dt>In the paper, full MNIST, ${num("C11", "150")} epochs</dt>

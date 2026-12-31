@@ -1,5 +1,7 @@
 # PRL on MNIST: the released CVaR threshold rule against the exact quantile
 
+[Open the interactive study](https://harsh23kashyap.github.io/prl-cvar-threshold-mnist/)
+
 An independent, small-scale study of "Probabilistically Robust Learning: Balancing Average- and Worst-case Performance" (Alexander Robey, Luiz F. O. Chamon, George J. Pappas, Hamed Hassani; ICML 2022; arXiv 2202.01136v3, https://arxiv.org/abs/2202.01136). Everything ran at reduced scale on one CPU-only laptop. This folder holds the protocol sealed before the run, the code, the raw per-image results, two independent checks of the numbers, and a static site with an inspection bench.
 
 ## Question
